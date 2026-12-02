@@ -31,20 +31,54 @@
 
 ## Screenshots
 
+### Release 2 — Current UI
+
 <table>
   <tr>
     <td align="center">
-      <img src="./docs/screenshots/g5-storm-replay.jpg" alt="HelioShield AI G5 storm replay dashboard" width="100%" />
+      <img src="./docs/screenshots/r2-en-charts.png" alt="HelioShield AI English telemetry and charts view" width="100%" />
       <br />
-      <sub>Historic May 2024 G5 storm replay</sub>
+      <sub>English telemetry and decision dashboard</sub>
     </td>
     <td align="center">
-      <img src="./docs/screenshots/telemetry-dashboard.jpg" alt="HelioShield AI live telemetry dashboard" width="100%" />
+      <img src="./docs/screenshots/r2-g5-ar-drawer.png" alt="HelioShield AI Arabic G5 storm causal drawer" width="100%" />
       <br />
-      <sub>Live telemetry and operational decision dashboard</sub>
+      <sub>Arabic G5 replay with Sun-to-Earth causal drawer</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./docs/screenshots/r2-mobile.png" alt="HelioShield AI responsive mobile interface" width="100%" />
+      <br />
+      <sub>Responsive mobile experience</sub>
+    </td>
+    <td align="center">
+      <img src="./docs/screenshots/r1-g5-storm.png" alt="HelioShield AI G5 storm replay" width="100%" />
+      <br />
+      <sub>Historic G5 storm replay</sub>
     </td>
   </tr>
 </table>
+
+### Telemetry & Responsive Views
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./docs/screenshots/r1-en-charts.png" alt="HelioShield AI English charts and telemetry" width="100%" />
+      <br />
+      <sub>Charts and live telemetry</sub>
+    </td>
+    <td align="center">
+      <img src="./docs/screenshots/r1-mobile.png" alt="HelioShield AI mobile dashboard" width="100%" />
+      <br />
+      <sub>Mobile dashboard</sub>
+    </td>
+  </tr>
+</table>
+
+> The repository also contains additional raw captures in `docs/screenshots/`; the gallery above keeps the README focused on the clearest product views.
+
 
 ---
 
