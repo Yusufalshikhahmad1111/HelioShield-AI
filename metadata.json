@@ -1,0 +1,6 @@
+{
+  "name": "HelioShield AI",
+  "description": "Bilingual Space-Weather Operational Decision AI Agent translating live NOAA SWPC, NASA CCMC DONKI, and Open-Meteo telemetry into deterministic GO / CAUTION / NO-GO decisions for drones, precision agriculture, HF radio, and aurora viewing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

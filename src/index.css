@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-display: 'Syne', 'IBM Plex Sans Arabic', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    background-color: #090807;
+    color: #F5EFE6;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #090807;
+    background-image:
+      radial-gradient(ellipse 75% 45% at 50% -12%, rgba(217, 119, 6, 0.14), transparent 70%),
+      radial-gradient(circle at 85% 22%, rgba(180, 83, 9, 0.06), transparent 45%),
+      radial-gradient(circle at 12% 72%, rgba(153, 27, 27, 0.05), transparent 45%);
+    color: #F5EFE6;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* Subtle warm obsidian deep-space starfield grain (zero blue) */
+.solar-starfield {
+  background-image:
+    radial-gradient(1px 1px at 14% 24%, rgba(254, 243, 199, 0.35), transparent),
+    radial-gradient(1px 1px at 32% 68%, rgba(245, 239, 230, 0.25), transparent),
+    radial-gradient(1.2px 1.2px at 56% 18%, rgba(251, 191, 36, 0.38), transparent),
+    radial-gradient(1px 1px at 74% 42%, rgba(245, 239, 230, 0.22), transparent),
+    radial-gradient(1.5px 1.5px at 88% 78%, rgba(253, 230, 138, 0.3), transparent),
+    radial-gradient(1px 1px at 22% 84%, rgba(245, 239, 230, 0.2), transparent),
+    radial-gradient(1px 1px at 66% 86%, rgba(251, 146, 60, 0.25), transparent);
+  background-size: 100% 100%;
+}
+
+/* Custom warm bronze scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0B0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E2720;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A3D31;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
