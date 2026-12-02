@@ -29,6 +29,25 @@
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./docs/screenshots/g5-storm-replay.jpg" alt="HelioShield AI G5 storm replay dashboard" width="100%" />
+      <br />
+      <sub>Historic May 2024 G5 storm replay</sub>
+    </td>
+    <td align="center">
+      <img src="./docs/screenshots/telemetry-dashboard.jpg" alt="HelioShield AI live telemetry dashboard" width="100%" />
+      <br />
+      <sub>Live telemetry and operational decision dashboard</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Architecture
 
 ```text
