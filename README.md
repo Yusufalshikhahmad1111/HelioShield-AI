@@ -159,3 +159,16 @@ npm run build     # Builds the production frontend bundle into dist/
 ## License
 
 Licensed under the [Apache License 2.0](./LICENSE).
+
+---
+
+## Copyright & Attribution
+
+Copyright © 2026 **Yusuf Al Shikhahmad**.
+
+This repository is licensed under the **Apache License 2.0**. See [LICENSE](./LICENSE) for the complete terms governing use, reproduction, modification, and redistribution of the original project.
+
+HelioShield AI integrates third-party scientific services and data sources, including **NOAA SWPC**, **NASA CCMC DONKI**, and **Open-Meteo**. Their names, trademarks, APIs, datasets, and related materials remain subject to their respective owners' terms and policies.
+
+Third-party dependencies remain subject to their own licenses. Where external material is referenced or adapted, the applicable attribution and license requirements should be respected.
+
